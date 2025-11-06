@@ -1,0 +1,87 @@
+{
+  "typography": {
+    "fontFamily": {
+      "primary": "System",
+      "secondary": "Helvetica Neue",
+      "monospace": "Menlo"
+    },
+    "heading": {
+      "h1": { "fontSize": 36, "fontWeight": "700", "lineHeight": 44, "color": "#0F172A" },
+      "h2": { "fontSize": 28, "fontWeight": "700", "lineHeight": 36, "color": "#0F172A" },
+      "h3": { "fontSize": 22, "fontWeight": "600", "lineHeight": 30, "color": "#0F172A" }
+    },
+    "body": {
+      "large": { "fontSize": 16, "fontWeight": "400", "lineHeight": 24, "color": "#334155" },
+      "medium": { "fontSize": 14, "fontWeight": "400", "lineHeight": 20, "color": "#475569" },
+      "small": { "fontSize": 12, "fontWeight": "400", "lineHeight": 18, "color": "#64748B" }
+    },
+    "label": {
+      "default": { "fontSize": 14, "fontWeight": "600", "color": "#0F172A" },
+      "badge": { "fontSize": 12, "fontWeight": "700", "textTransform": "uppercase" }
+    }
+  },
+
+  "colors": {
+    "primary": "#4F46E5",
+    "primaryLight": "#EEF2FF",
+    "secondary": "#6366F1",
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "text": "#0F172A",
+    "textSecondary": "#334155",
+    "border": "#E2E8F0",
+    "success": "#22C55E",
+    "warning": "#FACC15",
+    "error": "#EF4444",
+    "info": "#3B82F6",
+    "muted": "#94A3B8",
+    "badgeBlue": "#2563EB",
+    "badgeOrange": "#F97316",
+    "badgeGray": "#475569",
+    "status": {
+      "active": "#16A34A",
+      "scheduled": "#3B82F6",
+      "completed": "#9333EA"
+    }
+  },
+
+  "shadows": {
+    "xs": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 1 },
+      "shadowOpacity": 0.05,
+      "shadowRadius": 2,
+      "elevation": 1
+    },
+    "sm": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 2 },
+      "shadowOpacity": 0.08,
+      "shadowRadius": 3,
+      "elevation": 2
+    },
+    "md": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 4 },
+      "shadowOpacity": 0.1,
+      "shadowRadius": 5,
+      "elevation": 4
+    },
+    "lg": {
+      "shadowColor": "#000",
+      "shadowOffset": { "width": 0, "height": 6 },
+      "shadowOpacity": 0.15,
+      "shadowRadius": 8,
+      "elevation": 6
+    }
+  },
+
+  "radius": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24
+  }
+}
+
